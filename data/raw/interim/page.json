@@ -3,7 +3,7 @@
   "last_updated_raw": null,
   "window": {
     "from": "2026-09-18",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
   "biweekly": [
     {
@@ -108,23 +108,29 @@
   ],
   "publications": [
     {
-      "number": "AIR760-2026-10-S-7120-ACS",
-      "url": "https://ad.easa.europa.eu/ad/AIR760-2026-10-S-7120-ACS",
+      "number": "US-2026-23-05",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-23-05",
       "issued_by": "US",
-      "issue_date": "2026-12-03",
-      "effective_date": null,
-      "subject": "Cessna (Textron Aviation) Model 425 Engine Mount Cracks",
-      "class_hint": "SIB",
+      "issue_date": "2026-12-04",
+      "effective_date": "2026-12-28",
+      "subject": "Fuselage - Fuselage Frame Lower Lobe Areas - Inspection",
+      "class_hint": null,
       "approval_holders": [
-        "TEXTRON AVIATION INC."
+        "AVIATION PARTNERS BOEING",
+        "BOEING"
       ],
       "models": [
-        "425 (Conquest)"
+        "FAA STC ST01518SE",
+        "757",
+        "757-200",
+        "757-200CB",
+        "757-200PF",
+        "757-300"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/ACS_AIR760-2026-10-S-7120.pdf/SIB_AIR760-2026-10-S-7120-ACS_1",
-          "label": "ACS_AIR760-2026-10-S-7120.pdf",
+          "url": "https://ad.easa.europa.eu/blob/2026-23-05.pdf/AD_US-2026-23-05_1",
+          "label": "2026-23-05.pdf",
           "kind": "pdf"
         }
       ]
@@ -148,6 +154,28 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_148.pdf/PAD_26-148_1",
           "label": "EASA_PAD_26_148.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "AIR760-2026-10-S-7120-ACS",
+      "url": "https://ad.easa.europa.eu/ad/AIR760-2026-10-S-7120-ACS",
+      "issued_by": "US",
+      "issue_date": "2026-12-03",
+      "effective_date": null,
+      "subject": "Cessna (Textron Aviation) Model 425 Engine Mount Cracks",
+      "class_hint": "SIB",
+      "approval_holders": [
+        "TEXTRON AVIATION INC."
+      ],
+      "models": [
+        "425 (Conquest)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/ACS_AIR760-2026-10-S-7120.pdf/SIB_AIR760-2026-10-S-7120-ACS_1",
+          "label": "ACS_AIR760-2026-10-S-7120.pdf",
           "kind": "pdf"
         }
       ]
@@ -194,28 +222,6 @@
       ]
     },
     {
-      "number": "BR-2026-12-01",
-      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
-      "issued_by": "BR",
-      "issue_date": "2026-12-02",
-      "effective_date": "2026-12-03",
-      "subject": "Rudder Trim Control System - Inspection / Replacement",
-      "class_hint": null,
-      "approval_holders": [
-        "EMBRAER"
-      ],
-      "models": [
-        "EMB-505 (Phenom 300)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
-          "label": "AD_2026-12-01.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "26-147",
       "url": "https://ad.easa.europa.eu/ad/26-147",
       "issued_by": "EU",
@@ -239,28 +245,23 @@
       ]
     },
     {
-      "number": "US-2026-23-04",
-      "url": "https://ad.easa.europa.eu/ad/US-2026-23-04",
-      "issued_by": "US",
+      "number": "BR-2026-12-01",
+      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
+      "issued_by": "BR",
       "issue_date": "2026-12-02",
-      "effective_date": "2026-12-07",
-      "subject": "Auto Flight - Autothrottle Cruise Thrust Split Monitor - Test",
+      "effective_date": "2026-12-03",
+      "subject": "Rudder Trim Control System - Inspection / Replacement",
       "class_hint": null,
       "approval_holders": [
-        "BOEING"
+        "EMBRAER"
       ],
       "models": [
-        "737",
-        "737-600",
-        "737-700",
-        "737-700C",
-        "737-800",
-        "737-900"
+        "EMB-505 (Phenom 300)"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/2026-23-04.pdf/AD_US-2026-23-04_1",
-          "label": "2026-23-04.pdf",
+          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
+          "label": "AD_2026-12-01.pdf",
           "kind": "pdf"
         }
       ]
@@ -346,6 +347,33 @@
       ]
     },
     {
+      "number": "US-2026-23-04",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-23-04",
+      "issued_by": "US",
+      "issue_date": "2026-12-02",
+      "effective_date": "2026-12-07",
+      "subject": "Auto Flight - Autothrottle Cruise Thrust Split Monitor - Test",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "737",
+        "737-600",
+        "737-700",
+        "737-700C",
+        "737-800",
+        "737-900"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-23-04.pdf/AD_US-2026-23-04_1",
+          "label": "2026-23-04.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "26-146",
       "url": "https://ad.easa.europa.eu/ad/26-146",
       "issued_by": "EU",
@@ -363,6 +391,35 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_146.pdf/PAD_26-146_1",
           "label": "EASA_PAD_26_146.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "CF-2026-61",
+      "url": "https://ad.easa.europa.eu/ad/CF-2026-61",
+      "issued_by": "CA",
+      "issue_date": "2026-12-01",
+      "effective_date": "2026-12-07",
+      "subject": "Electrical System Installation – Ram Air Turbine Harness Low Clearance in Middle Fuselage - Inspection",
+      "class_hint": null,
+      "approval_holders": [
+        "AIRBUS CANADA LP"
+      ],
+      "models": [
+        "BD-500 (A220 Series)",
+        "BD-500-1A10 (A220-100)",
+        "BD-500-1A11 (A220-300)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-E.pdf/AD_CF-2026-61_1",
+          "label": "CF-2026-61-E.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-F.pdf/AD_CF-2026-61_2",
+          "label": "CF-2026-61-F.pdf",
           "kind": "pdf"
         }
       ]
@@ -436,35 +493,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_145.pdf/PAD_26-145_1",
           "label": "EASA_PAD_26_145.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "CF-2026-61",
-      "url": "https://ad.easa.europa.eu/ad/CF-2026-61",
-      "issued_by": "CA",
-      "issue_date": "2026-12-01",
-      "effective_date": "2026-12-07",
-      "subject": "Electrical System Installation – Ram Air Turbine Harness Low Clearance in Middle Fuselage - Inspection",
-      "class_hint": null,
-      "approval_holders": [
-        "AIRBUS CANADA LP"
-      ],
-      "models": [
-        "BD-500 (A220 Series)",
-        "BD-500-1A10 (A220-100)",
-        "BD-500-1A11 (A220-300)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-E.pdf/AD_CF-2026-61_1",
-          "label": "CF-2026-61-E.pdf",
-          "kind": "pdf"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-F.pdf/AD_CF-2026-61_2",
-          "label": "CF-2026-61-F.pdf",
           "kind": "pdf"
         }
       ]
