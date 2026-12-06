@@ -210,14 +210,14 @@
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0230.pdf/AD_2026-0230_1",
-          "label": "EASA_AD_2026_0230.pdf",
-          "kind": "pdf"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_123.zip/AD_2026-0230_2",
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_123.zip/AD_2026-0230_1",
           "label": "EASA_PAD_26_123.zip",
           "kind": "zip"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0230.pdf/AD_2026-0230_2",
+          "label": "EASA_AD_2026_0230.pdf",
+          "kind": "pdf"
         }
       ]
     },
