@@ -1,0 +1,22 @@
+{
+  "period": 25,
+  "from": "2026-11-23",
+  "to": "2026-12-06",
+  "rows": 19,
+  "csv": {
+    "url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-23_2026-12-06_25-2026.csv/biweekly",
+    "label": "CSV",
+    "zip_filename": "easa_biweekly_25-2026.csv",
+    "member": "easa_biweekly_25-2026.csv",
+    "sha256": "020cc9253ea20b614c8634745467f0842c3faef7f8ed0bf25c9925e9ba08d28b",
+    "bytes": 2531
+  },
+  "html": {
+    "url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-23_2026-12-06_25-2026.html/biweekly",
+    "label": "HTML"
+  },
+  "pdf": {
+    "url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-23_2026-12-06_25-2026.pdf/biweekly",
+    "label": "PDF"
+  }
+}

@@ -113,17 +113,26 @@
         "csv_url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-09_2026-11-22_24-2026.csv/biweekly",
         "csv_label": "CSV",
         "sha256": "482f8619d61f6346985a5f23129a8d9567a2954b2921947ad888304b11ffd39c"
+      },
+      {
+        "period": 25,
+        "from": "2026-11-23",
+        "to": "2026-12-06",
+        "rows": 19,
+        "csv_url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-23_2026-12-06_25-2026.csv/biweekly",
+        "csv_label": "CSV",
+        "sha256": "020cc9253ea20b614c8634745467f0842c3faef7f8ed0bf25c9925e9ba08d28b"
       }
     ],
     "interim_page": {
       "url": "https://ad.easa.europa.eu/",
       "last_updated_raw": null,
-      "records": 138,
+      "records": 141,
       "issue_date_min": "2026-09-18",
-      "issue_date_max": "2026-12-04",
-      "biweekly_periods": 9,
+      "issue_date_max": "2026-12-07",
+      "biweekly_periods": 10,
       "window_from": "2026-09-18",
-      "window_to": "2026-12-04",
+      "window_to": "2026-12-07",
       "note": "The interim page was retired in November 2026. These rows are the Safety Publications Tool publications in the window that are missing from the archive or newer than the archive's copy."
     },
     "safety_publications_tool": {
@@ -134,15 +143,15 @@
   },
   "normalized": {
     "ad": {
-      "records": 17535,
+      "records": 17538,
       "by_class": {
-        "AD": 16615,
+        "AD": 16617,
         "ADR": 142,
         "EAD": 696,
-        "PAD": 82
+        "PAD": 83
       },
       "issue_date_min": "1957-11-25",
-      "issue_date_max": "2026-12-04"
+      "issue_date_max": "2026-12-07"
     },
     "sib": {
       "records": 969,
@@ -161,26 +170,26 @@
       "issue_date_max": "2026-08-06"
     },
     "all": {
-      "records": 18517,
+      "records": 18520,
       "by_class": {
-        "AD": 16615,
+        "AD": 16617,
         "ADR": 142,
         "EAD": 696,
-        "PAD": 82,
+        "PAD": 83,
         "SD": 13,
         "SIB": 969
       },
       "issue_date_min": "1957-11-25",
-      "issue_date_max": "2026-12-04"
+      "issue_date_max": "2026-12-07"
     }
   },
   "overlap": {
     "in_all_three": 47,
     "in_archive_and_biweekly": 120,
     "in_archive_and_interim": 54,
-    "in_biweekly_and_interim": 86,
+    "in_biweekly_and_interim": 103,
     "only_archive": 18302,
     "only_biweekly": 4,
-    "only_interim": 45
+    "only_interim": 31
   }
 }

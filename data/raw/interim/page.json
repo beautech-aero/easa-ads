@@ -3,7 +3,7 @@
   "last_updated_raw": null,
   "window": {
     "from": "2026-09-18",
-    "to": "2026-12-04"
+    "to": "2026-12-07"
   },
   "biweekly": [
     {
@@ -104,9 +104,95 @@
       "html_label": "HTML",
       "pdf_url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-09_2026-11-22_24-2026.pdf/biweekly",
       "pdf_label": "PDF"
+    },
+    {
+      "period": 25,
+      "from": "2026-11-23",
+      "to": "2026-12-06",
+      "csv_url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-23_2026-12-06_25-2026.csv/biweekly",
+      "csv_label": "CSV",
+      "html_url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-23_2026-12-06_25-2026.html/biweekly",
+      "html_label": "HTML",
+      "pdf_url": "https://ad.easa.europa.eu/blob/easa_biweekly_2026-11-23_2026-12-06_25-2026.pdf/biweekly",
+      "pdf_label": "PDF"
     }
   ],
   "publications": [
+    {
+      "number": "26-149",
+      "url": "https://ad.easa.europa.eu/ad/26-149",
+      "issued_by": "EU",
+      "issue_date": "2026-12-07",
+      "effective_date": null,
+      "subject": "Rotorcraft Flight Manual – Section Emergency Procedures – Amendment Integrated Modular Avionics – Ethernet Network – Inspection / Modification",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "AIRBUS HELICOPTERS DEUTSCHLAND"
+      ],
+      "models": [
+        "EC135",
+        "635",
+        "EC135 P3",
+        "EC135 T3"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_149.pdf/PAD_26-149_1",
+          "label": "EASA_PAD_26_149.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "US-2026-22-09",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-22-09",
+      "issued_by": "US",
+      "issue_date": "2026-12-07",
+      "effective_date": "2026-12-14",
+      "subject": "Navigation - Low Range Radio Altimeter Non-Computed Data Outputs - Replacement",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "787",
+        "787-10",
+        "787-8",
+        "787-9"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-22-09.pdf/AD_US-2026-22-09_1",
+          "label": "2026-22-09.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "US-2026-22-05",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-22-05",
+      "issued_by": "US",
+      "issue_date": "2026-12-07",
+      "effective_date": "2026-12-07",
+      "subject": "Wings - Potential Sealant Defect On Fuel Tank Volume - Inspection / Repair / Replacement",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "787",
+        "787-10",
+        "787-8",
+        "787-9"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-22-05.pdf/AD_US-2026-22-05_1",
+          "label": "2026-22-05.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
     {
       "number": "US-2026-23-05",
       "url": "https://ad.easa.europa.eu/ad/US-2026-23-05",
@@ -245,33 +331,11 @@
       ]
     },
     {
-      "number": "BR-2026-12-01",
-      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
-      "issued_by": "BR",
-      "issue_date": "2026-12-02",
-      "effective_date": "2026-12-03",
-      "subject": "Rudder Trim Control System - Inspection / Replacement",
-      "class_hint": null,
-      "approval_holders": [
-        "EMBRAER"
-      ],
-      "models": [
-        "EMB-505 (Phenom 300)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
-          "label": "AD_2026-12-01.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "2026-0133R1",
       "url": "https://ad.easa.europa.eu/ad/2026-0133R1",
       "issued_by": "EU",
       "issue_date": "2026-12-02",
-      "effective_date": "2026-07-22",
+      "effective_date": "2026-12-09",
       "subject": "Fuselage – Centre Fuselage Forward Pressure Bulkhead – Inspection",
       "class_hint": null,
       "approval_holders": [
@@ -374,23 +438,23 @@
       ]
     },
     {
-      "number": "26-146",
-      "url": "https://ad.easa.europa.eu/ad/26-146",
-      "issued_by": "EU",
-      "issue_date": "2026-12-01",
-      "effective_date": null,
-      "subject": "Landing Gear – Nose Landing Gear / Torque Link Bolts – Replacement",
-      "class_hint": "PAD",
+      "number": "BR-2026-12-01",
+      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
+      "issued_by": "BR",
+      "issue_date": "2026-12-02",
+      "effective_date": "2026-12-03",
+      "subject": "Rudder Trim Control System - Inspection / Replacement",
+      "class_hint": null,
       "approval_holders": [
-        "PILATUS AIRCRAFT LTD"
+        "EMBRAER"
       ],
       "models": [
-        "PC-24"
+        "EMB-505 (Phenom 300)"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_146.pdf/PAD_26-146_1",
-          "label": "EASA_PAD_26_146.pdf",
+          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
+          "label": "AD_2026-12-01.pdf",
           "kind": "pdf"
         }
       ]
@@ -493,6 +557,28 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_145.pdf/PAD_26-145_1",
           "label": "EASA_PAD_26_145.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "26-146",
+      "url": "https://ad.easa.europa.eu/ad/26-146",
+      "issued_by": "EU",
+      "issue_date": "2026-12-01",
+      "effective_date": null,
+      "subject": "Landing Gear – Nose Landing Gear / Torque Link Bolts – Replacement",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "PILATUS AIRCRAFT LTD"
+      ],
+      "models": [
+        "PC-24"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_146.pdf/PAD_26-146_1",
+          "label": "EASA_PAD_26_146.pdf",
           "kind": "pdf"
         }
       ]
