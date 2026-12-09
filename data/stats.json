@@ -127,12 +127,12 @@
     "interim_page": {
       "url": "https://ad.easa.europa.eu/",
       "last_updated_raw": null,
-      "records": 141,
+      "records": 142,
       "issue_date_min": "2026-09-18",
-      "issue_date_max": "2026-12-07",
+      "issue_date_max": "2026-12-08",
       "biweekly_periods": 10,
       "window_from": "2026-09-18",
-      "window_to": "2026-12-07",
+      "window_to": "2026-12-08",
       "note": "The interim page was retired in November 2026. These rows are the Safety Publications Tool publications in the window that are missing from the archive or newer than the archive's copy."
     },
     "safety_publications_tool": {
@@ -143,15 +143,15 @@
   },
   "normalized": {
     "ad": {
-      "records": 17538,
+      "records": 17540,
       "by_class": {
-        "AD": 16617,
+        "AD": 16620,
         "ADR": 142,
         "EAD": 696,
-        "PAD": 83
+        "PAD": 82
       },
       "issue_date_min": "1957-11-25",
-      "issue_date_max": "2026-12-07"
+      "issue_date_max": "2026-12-08"
     },
     "sib": {
       "records": 969,
@@ -170,26 +170,26 @@
       "issue_date_max": "2026-08-06"
     },
     "all": {
-      "records": 18520,
+      "records": 18522,
       "by_class": {
-        "AD": 16617,
+        "AD": 16620,
         "ADR": 142,
         "EAD": 696,
-        "PAD": 83,
+        "PAD": 82,
         "SD": 13,
         "SIB": 969
       },
       "issue_date_min": "1957-11-25",
-      "issue_date_max": "2026-12-07"
+      "issue_date_max": "2026-12-08"
     }
   },
   "overlap": {
     "in_all_three": 47,
     "in_archive_and_biweekly": 120,
-    "in_archive_and_interim": 54,
+    "in_archive_and_interim": 53,
     "in_biweekly_and_interim": 103,
-    "only_archive": 18302,
+    "only_archive": 18303,
     "only_biweekly": 4,
-    "only_interim": 31
+    "only_interim": 33
   }
 }
