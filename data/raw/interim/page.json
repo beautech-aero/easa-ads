@@ -3,7 +3,7 @@
   "last_updated_raw": null,
   "window": {
     "from": "2026-09-18",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
   },
   "biweekly": [
     {
@@ -119,6 +119,110 @@
   ],
   "publications": [
     {
+      "number": "26-151",
+      "url": "https://ad.easa.europa.eu/ad/26-151",
+      "issued_by": "EU",
+      "issue_date": "2026-12-09",
+      "effective_date": null,
+      "subject": "Tail Rotor – Pitch Control Arm – Inspection",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "LEONARDO S.p.A. HELICOPTERS"
+      ],
+      "models": [
+        "AW189"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_151.pdf/PAD_26-151_1",
+          "label": "EASA_PAD_26_151.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "26-150",
+      "url": "https://ad.easa.europa.eu/ad/26-150",
+      "issued_by": "EU",
+      "issue_date": "2026-12-09",
+      "effective_date": null,
+      "subject": "Time Limits / Maintenance Checks – Time Limits Manual / Maintenance Programme – Amendment",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "ROLLS-ROYCE DEUTSCHLAND Ltd & Co KG"
+      ],
+      "models": [
+        "TRENT 7000",
+        "Trent7000-72",
+        "Trent7000-72C"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_150.pdf/PAD_26-150_1",
+          "label": "EASA_PAD_26_150.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "SD-2021-01-CN",
+      "url": "https://ad.easa.europa.eu/ad/SD-2021-01-CN",
+      "issued_by": "EU",
+      "issue_date": "2026-12-09",
+      "effective_date": "2026-12-09",
+      "subject": "CANCELLED - Boeing 737-8, 737-8200 and 737-9 (MAX) Aeroplanes – Return to Service",
+      "class_hint": "SD",
+      "approval_holders": [
+        "Safety Directives"
+      ],
+      "models": [
+        "Airworthiness",
+        "Fixed Wings",
+        "Operations"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_SD_2021_01_CN.pdf/SD_SD-2021-01-CN_1",
+          "label": "EASA_SD_2021_01_CN.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_SD_SD-2021-01-CN.zip/SD_SD-2021-01-CN_2",
+          "label": "EASA_SD_SD-2021-01-CN.zip",
+          "kind": "zip"
+        }
+      ]
+    },
+    {
+      "number": "2021-0039R3",
+      "url": "https://ad.easa.europa.eu/ad/2021-0039R3",
+      "issued_by": "EU",
+      "issue_date": "2026-12-09",
+      "effective_date": "2026-12-09",
+      "subject": "Return to Service",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "737",
+        "737-8 (MAX)",
+        "737-9 (MAX)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0039_R3.pdf/AD_2021-0039R3_1",
+          "label": "EASA_AD_2021_0039_R3.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021-0039R3.zip/AD_2021-0039R3_2",
+          "label": "EASA_AD_2021-0039R3.zip",
+          "kind": "zip"
+        }
+      ]
+    },
+    {
       "number": "2026-0232",
       "url": "https://ad.easa.europa.eu/ad/2026-0232",
       "issued_by": "EU",
@@ -138,35 +242,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0232.pdf/AD_2026-0232_1",
           "label": "EASA_AD_2026_0232.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "2026-0231",
-      "url": "https://ad.easa.europa.eu/ad/2026-0231",
-      "issued_by": "EU",
-      "issue_date": "2026-12-08",
-      "effective_date": "2026-12-22",
-      "subject": "Flight Controls – Aileron and Tab / Crank Arm Rivets for the Aileron Potentiometer – Inspection",
-      "class_hint": null,
-      "approval_holders": [
-        "SAAB AB"
-      ],
-      "models": [
-        "340",
-        "340B",
-        "SF340A"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_131.zip/AD_2026-0231_1",
-          "label": "EASA_PAD_26_131.zip",
-          "kind": "zip"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0231.pdf/AD_2026-0231_2",
-          "label": "EASA_AD_2026_0231.pdf",
           "kind": "pdf"
         }
       ]
@@ -279,26 +354,30 @@
       ]
     },
     {
-      "number": "26-149",
-      "url": "https://ad.easa.europa.eu/ad/26-149",
+      "number": "2026-0231",
+      "url": "https://ad.easa.europa.eu/ad/2026-0231",
       "issued_by": "EU",
-      "issue_date": "2026-12-07",
-      "effective_date": null,
-      "subject": "Rotorcraft Flight Manual – Section Emergency Procedures – Amendment Integrated Modular Avionics – Ethernet Network – Inspection / Modification",
-      "class_hint": "PAD",
+      "issue_date": "2026-12-08",
+      "effective_date": "2026-12-22",
+      "subject": "Flight Controls – Aileron and Tab / Crank Arm Rivets for the Aileron Potentiometer – Inspection",
+      "class_hint": null,
       "approval_holders": [
-        "AIRBUS HELICOPTERS DEUTSCHLAND"
+        "SAAB AB"
       ],
       "models": [
-        "EC135",
-        "635",
-        "EC135 P3",
-        "EC135 T3"
+        "340",
+        "340B",
+        "SF340A"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_149.pdf/PAD_26-149_1",
-          "label": "EASA_PAD_26_149.pdf",
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_131.zip/AD_2026-0231_1",
+          "label": "EASA_PAD_26_131.zip",
+          "kind": "zip"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0231.pdf/AD_2026-0231_2",
+          "label": "EASA_AD_2026_0231.pdf",
           "kind": "pdf"
         }
       ]
@@ -324,6 +403,31 @@
         {
           "url": "https://ad.easa.europa.eu/blob/2026-22-09.pdf/AD_US-2026-22-09_1",
           "label": "2026-22-09.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "26-149",
+      "url": "https://ad.easa.europa.eu/ad/26-149",
+      "issued_by": "EU",
+      "issue_date": "2026-12-07",
+      "effective_date": null,
+      "subject": "Rotorcraft Flight Manual – Section Emergency Procedures – Amendment Integrated Modular Avionics – Ethernet Network – Inspection / Modification",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "AIRBUS HELICOPTERS DEUTSCHLAND"
+      ],
+      "models": [
+        "EC135",
+        "635",
+        "EC135 P3",
+        "EC135 T3"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_149.pdf/PAD_26-149_1",
+          "label": "EASA_PAD_26_149.pdf",
           "kind": "pdf"
         }
       ]
@@ -382,6 +486,28 @@
       ]
     },
     {
+      "number": "AIR760-2026-10-S-7120-ACS",
+      "url": "https://ad.easa.europa.eu/ad/AIR760-2026-10-S-7120-ACS",
+      "issued_by": "US",
+      "issue_date": "2026-12-03",
+      "effective_date": null,
+      "subject": "Cessna (Textron Aviation) Model 425 Engine Mount Cracks",
+      "class_hint": "SIB",
+      "approval_holders": [
+        "TEXTRON AVIATION INC."
+      ],
+      "models": [
+        "425 (Conquest)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/ACS_AIR760-2026-10-S-7120.pdf/SIB_AIR760-2026-10-S-7120-ACS_1",
+          "label": "ACS_AIR760-2026-10-S-7120.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "26-148",
       "url": "https://ad.easa.europa.eu/ad/26-148",
       "issued_by": "EU",
@@ -400,28 +526,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_148.pdf/PAD_26-148_1",
           "label": "EASA_PAD_26_148.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "AIR760-2026-10-S-7120-ACS",
-      "url": "https://ad.easa.europa.eu/ad/AIR760-2026-10-S-7120-ACS",
-      "issued_by": "US",
-      "issue_date": "2026-12-03",
-      "effective_date": null,
-      "subject": "Cessna (Textron Aviation) Model 425 Engine Mount Cracks",
-      "class_hint": "SIB",
-      "approval_holders": [
-        "TEXTRON AVIATION INC."
-      ],
-      "models": [
-        "425 (Conquest)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/ACS_AIR760-2026-10-S-7120.pdf/SIB_AIR760-2026-10-S-7120-ACS_1",
-          "label": "ACS_AIR760-2026-10-S-7120.pdf",
           "kind": "pdf"
         }
       ]
@@ -468,6 +572,28 @@
       ]
     },
     {
+      "number": "BR-2026-12-01",
+      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
+      "issued_by": "BR",
+      "issue_date": "2026-12-02",
+      "effective_date": "2026-12-03",
+      "subject": "Rudder Trim Control System - Inspection / Replacement",
+      "class_hint": null,
+      "approval_holders": [
+        "EMBRAER"
+      ],
+      "models": [
+        "EMB-505 (Phenom 300)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
+          "label": "AD_2026-12-01.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "26-147",
       "url": "https://ad.easa.europa.eu/ad/26-147",
       "issued_by": "EU",
@@ -486,28 +612,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_147.pdf/PAD_26-147_1",
           "label": "EASA_PAD_26_147.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "BR-2026-12-01",
-      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
-      "issued_by": "BR",
-      "issue_date": "2026-12-02",
-      "effective_date": "2026-12-03",
-      "subject": "Rudder Trim Control System - Inspection / Replacement",
-      "class_hint": null,
-      "approval_holders": [
-        "EMBRAER"
-      ],
-      "models": [
-        "EMB-505 (Phenom 300)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
-          "label": "AD_2026-12-01.pdf",
           "kind": "pdf"
         }
       ]
