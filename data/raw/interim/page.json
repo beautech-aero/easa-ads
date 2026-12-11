@@ -3,7 +3,7 @@
   "last_updated_raw": null,
   "window": {
     "from": "2026-09-18",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
   },
   "biweekly": [
     {
@@ -119,6 +119,103 @@
   ],
   "publications": [
     {
+      "number": "2026-0234",
+      "url": "https://ad.easa.europa.eu/ad/2026-0234",
+      "issued_by": "EU",
+      "issue_date": "2026-12-10",
+      "effective_date": "2026-12-24",
+      "subject": "Fuselage – Cargo Compartment Panels Sealing Tape – Inspection",
+      "class_hint": null,
+      "approval_holders": [
+        "AIRBUS S.A.S."
+      ],
+      "models": [
+        "A350",
+        "A350-1041",
+        "A350-941"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0234.pdf/AD_2026-0234_1",
+          "label": "EASA_AD_2026_0234.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "26-153",
+      "url": "https://ad.easa.europa.eu/ad/26-153",
+      "issued_by": "EU",
+      "issue_date": "2026-12-10",
+      "effective_date": null,
+      "subject": "Fuselage – Overhead Storage Compartment Crash Rods – Inspection",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "AIRBUS S.A.S."
+      ],
+      "models": [
+        "A350",
+        "A350-1041",
+        "A350-941"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_153.pdf/PAD_26-153_1",
+          "label": "EASA_PAD_26_153.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "26-152",
+      "url": "https://ad.easa.europa.eu/ad/26-152",
+      "issued_by": "EU",
+      "issue_date": "2026-12-10",
+      "effective_date": null,
+      "subject": "Time Limits / Maintenance Checks – Airworthiness Limitations Section Part 5, Fuel Airworthiness Limitations – Amendment",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "AIRBUS S.A.S."
+      ],
+      "models": [
+        "A350",
+        "A350-1041",
+        "A350-941"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_152.pdf/PAD_26-152_1",
+          "label": "EASA_PAD_26_152.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "US-2026-24-10",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-24-10",
+      "issued_by": "US",
+      "issue_date": "2026-12-10",
+      "effective_date": "2026-12-24",
+      "subject": "Turbine Engine - Stages 2-5 High-Pressure Compressor Spool Aft Flange Bolthole - Inspection",
+      "class_hint": null,
+      "approval_holders": [
+        "ENGINE ALLIANCE LLC"
+      ],
+      "models": [
+        "GP7200",
+        "GP7270",
+        "GP7272",
+        "GP7277"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-24-10.pdf/AD_US-2026-24-10_1",
+          "label": "2026-24-10.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "26-151",
       "url": "https://ad.easa.europa.eu/ad/26-151",
       "issued_by": "EU",
@@ -165,6 +262,35 @@
       ]
     },
     {
+      "number": "2021-0039R3",
+      "url": "https://ad.easa.europa.eu/ad/2021-0039R3",
+      "issued_by": "EU",
+      "issue_date": "2026-12-09",
+      "effective_date": "2026-12-09",
+      "subject": "Return to Service",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "737",
+        "737-8 (MAX)",
+        "737-9 (MAX)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0039_R3.pdf/AD_2021-0039R3_1",
+          "label": "EASA_AD_2021_0039_R3.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021-0039R3.zip/AD_2021-0039R3_2",
+          "label": "EASA_AD_2021-0039R3.zip",
+          "kind": "zip"
+        }
+      ]
+    },
+    {
       "number": "SD-2021-01-CN",
       "url": "https://ad.easa.europa.eu/ad/SD-2021-01-CN",
       "issued_by": "EU",
@@ -194,31 +320,31 @@
       ]
     },
     {
-      "number": "2021-0039R3",
-      "url": "https://ad.easa.europa.eu/ad/2021-0039R3",
+      "number": "2026-0231",
+      "url": "https://ad.easa.europa.eu/ad/2026-0231",
       "issued_by": "EU",
-      "issue_date": "2026-12-09",
-      "effective_date": "2026-12-09",
-      "subject": "Return to Service",
+      "issue_date": "2026-12-08",
+      "effective_date": "2026-12-22",
+      "subject": "Flight Controls – Aileron and Tab / Crank Arm Rivets for the Aileron Potentiometer – Inspection",
       "class_hint": null,
       "approval_holders": [
-        "BOEING"
+        "SAAB AB"
       ],
       "models": [
-        "737",
-        "737-8 (MAX)",
-        "737-9 (MAX)"
+        "340",
+        "340B",
+        "SF340A"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0039_R3.pdf/AD_2021-0039R3_1",
-          "label": "EASA_AD_2021_0039_R3.pdf",
-          "kind": "pdf"
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_131.zip/AD_2026-0231_1",
+          "label": "EASA_PAD_26_131.zip",
+          "kind": "zip"
         },
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021-0039R3.zip/AD_2021-0039R3_2",
-          "label": "EASA_AD_2021-0039R3.zip",
-          "kind": "zip"
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0231.pdf/AD_2026-0231_2",
+          "label": "EASA_AD_2026_0231.pdf",
+          "kind": "pdf"
         }
       ]
     },
@@ -354,30 +480,26 @@
       ]
     },
     {
-      "number": "2026-0231",
-      "url": "https://ad.easa.europa.eu/ad/2026-0231",
+      "number": "26-149",
+      "url": "https://ad.easa.europa.eu/ad/26-149",
       "issued_by": "EU",
-      "issue_date": "2026-12-08",
-      "effective_date": "2026-12-22",
-      "subject": "Flight Controls – Aileron and Tab / Crank Arm Rivets for the Aileron Potentiometer – Inspection",
-      "class_hint": null,
+      "issue_date": "2026-12-07",
+      "effective_date": null,
+      "subject": "Rotorcraft Flight Manual – Section Emergency Procedures – Amendment Integrated Modular Avionics – Ethernet Network – Inspection / Modification",
+      "class_hint": "PAD",
       "approval_holders": [
-        "SAAB AB"
+        "AIRBUS HELICOPTERS DEUTSCHLAND"
       ],
       "models": [
-        "340",
-        "340B",
-        "SF340A"
+        "EC135",
+        "635",
+        "EC135 P3",
+        "EC135 T3"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_131.zip/AD_2026-0231_1",
-          "label": "EASA_PAD_26_131.zip",
-          "kind": "zip"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0231.pdf/AD_2026-0231_2",
-          "label": "EASA_AD_2026_0231.pdf",
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_149.pdf/PAD_26-149_1",
+          "label": "EASA_PAD_26_149.pdf",
           "kind": "pdf"
         }
       ]
@@ -403,31 +525,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/2026-22-09.pdf/AD_US-2026-22-09_1",
           "label": "2026-22-09.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "26-149",
-      "url": "https://ad.easa.europa.eu/ad/26-149",
-      "issued_by": "EU",
-      "issue_date": "2026-12-07",
-      "effective_date": null,
-      "subject": "Rotorcraft Flight Manual – Section Emergency Procedures – Amendment Integrated Modular Avionics – Ethernet Network – Inspection / Modification",
-      "class_hint": "PAD",
-      "approval_holders": [
-        "AIRBUS HELICOPTERS DEUTSCHLAND"
-      ],
-      "models": [
-        "EC135",
-        "635",
-        "EC135 P3",
-        "EC135 T3"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_149.pdf/PAD_26-149_1",
-          "label": "EASA_PAD_26_149.pdf",
           "kind": "pdf"
         }
       ]
@@ -486,28 +583,6 @@
       ]
     },
     {
-      "number": "AIR760-2026-10-S-7120-ACS",
-      "url": "https://ad.easa.europa.eu/ad/AIR760-2026-10-S-7120-ACS",
-      "issued_by": "US",
-      "issue_date": "2026-12-03",
-      "effective_date": null,
-      "subject": "Cessna (Textron Aviation) Model 425 Engine Mount Cracks",
-      "class_hint": "SIB",
-      "approval_holders": [
-        "TEXTRON AVIATION INC."
-      ],
-      "models": [
-        "425 (Conquest)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/ACS_AIR760-2026-10-S-7120.pdf/SIB_AIR760-2026-10-S-7120-ACS_1",
-          "label": "ACS_AIR760-2026-10-S-7120.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "26-148",
       "url": "https://ad.easa.europa.eu/ad/26-148",
       "issued_by": "EU",
@@ -526,6 +601,28 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_148.pdf/PAD_26-148_1",
           "label": "EASA_PAD_26_148.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "AIR760-2026-10-S-7120-ACS",
+      "url": "https://ad.easa.europa.eu/ad/AIR760-2026-10-S-7120-ACS",
+      "issued_by": "US",
+      "issue_date": "2026-12-03",
+      "effective_date": null,
+      "subject": "Cessna (Textron Aviation) Model 425 Engine Mount Cracks",
+      "class_hint": "SIB",
+      "approval_holders": [
+        "TEXTRON AVIATION INC."
+      ],
+      "models": [
+        "425 (Conquest)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/ACS_AIR760-2026-10-S-7120.pdf/SIB_AIR760-2026-10-S-7120-ACS_1",
+          "label": "ACS_AIR760-2026-10-S-7120.pdf",
           "kind": "pdf"
         }
       ]
@@ -572,28 +669,6 @@
       ]
     },
     {
-      "number": "BR-2026-12-01",
-      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
-      "issued_by": "BR",
-      "issue_date": "2026-12-02",
-      "effective_date": "2026-12-03",
-      "subject": "Rudder Trim Control System - Inspection / Replacement",
-      "class_hint": null,
-      "approval_holders": [
-        "EMBRAER"
-      ],
-      "models": [
-        "EMB-505 (Phenom 300)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
-          "label": "AD_2026-12-01.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "26-147",
       "url": "https://ad.easa.europa.eu/ad/26-147",
       "issued_by": "EU",
@@ -617,28 +692,23 @@
       ]
     },
     {
-      "number": "US-2026-23-04",
-      "url": "https://ad.easa.europa.eu/ad/US-2026-23-04",
-      "issued_by": "US",
+      "number": "BR-2026-12-01",
+      "url": "https://ad.easa.europa.eu/ad/BR-2026-12-01",
+      "issued_by": "BR",
       "issue_date": "2026-12-02",
-      "effective_date": "2026-12-07",
-      "subject": "Auto Flight - Autothrottle Cruise Thrust Split Monitor - Test",
+      "effective_date": "2026-12-03",
+      "subject": "Rudder Trim Control System - Inspection / Replacement",
       "class_hint": null,
       "approval_holders": [
-        "BOEING"
+        "EMBRAER"
       ],
       "models": [
-        "737",
-        "737-600",
-        "737-700",
-        "737-700C",
-        "737-800",
-        "737-900"
+        "EMB-505 (Phenom 300)"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/2026-23-04.pdf/AD_US-2026-23-04_1",
-          "label": "2026-23-04.pdf",
+          "url": "https://ad.easa.europa.eu/blob/AD_2026-12-01.pdf/AD_BR-2026-12-01_1",
+          "label": "AD_2026-12-01.pdf",
           "kind": "pdf"
         }
       ]
@@ -724,6 +794,33 @@
       ]
     },
     {
+      "number": "US-2026-23-04",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-23-04",
+      "issued_by": "US",
+      "issue_date": "2026-12-02",
+      "effective_date": "2026-12-07",
+      "subject": "Auto Flight - Autothrottle Cruise Thrust Split Monitor - Test",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "737",
+        "737-600",
+        "737-700",
+        "737-700C",
+        "737-800",
+        "737-900"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-23-04.pdf/AD_US-2026-23-04_1",
+          "label": "2026-23-04.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "26-146",
       "url": "https://ad.easa.europa.eu/ad/26-146",
       "issued_by": "EU",
@@ -741,6 +838,35 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_146.pdf/PAD_26-146_1",
           "label": "EASA_PAD_26_146.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "CF-2026-61",
+      "url": "https://ad.easa.europa.eu/ad/CF-2026-61",
+      "issued_by": "CA",
+      "issue_date": "2026-12-01",
+      "effective_date": "2026-12-07",
+      "subject": "Electrical System Installation – Ram Air Turbine Harness Low Clearance in Middle Fuselage - Inspection",
+      "class_hint": null,
+      "approval_holders": [
+        "AIRBUS CANADA LP"
+      ],
+      "models": [
+        "BD-500 (A220 Series)",
+        "BD-500-1A10 (A220-100)",
+        "BD-500-1A11 (A220-300)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-E.pdf/AD_CF-2026-61_1",
+          "label": "CF-2026-61-E.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-F.pdf/AD_CF-2026-61_2",
+          "label": "CF-2026-61-F.pdf",
           "kind": "pdf"
         }
       ]
@@ -814,35 +940,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_145.pdf/PAD_26-145_1",
           "label": "EASA_PAD_26_145.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "CF-2026-61",
-      "url": "https://ad.easa.europa.eu/ad/CF-2026-61",
-      "issued_by": "CA",
-      "issue_date": "2026-12-01",
-      "effective_date": "2026-12-07",
-      "subject": "Electrical System Installation – Ram Air Turbine Harness Low Clearance in Middle Fuselage - Inspection",
-      "class_hint": null,
-      "approval_holders": [
-        "AIRBUS CANADA LP"
-      ],
-      "models": [
-        "BD-500 (A220 Series)",
-        "BD-500-1A10 (A220-100)",
-        "BD-500-1A11 (A220-300)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-E.pdf/AD_CF-2026-61_1",
-          "label": "CF-2026-61-E.pdf",
-          "kind": "pdf"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-F.pdf/AD_CF-2026-61_2",
-          "label": "CF-2026-61-F.pdf",
           "kind": "pdf"
         }
       ]
@@ -1008,7 +1105,7 @@
       "issued_by": "EU",
       "issue_date": "2026-11-30",
       "effective_date": "2026-12-07",
-      "subject": "Fuselage – Cargo Compartment Panels Sealing Tape – Inspection",
+      "subject": "SUPERSEDED BY EASA AD 2026-0234",
       "class_hint": null,
       "approval_holders": [
         "AIRBUS S.A.S."
@@ -1020,14 +1117,14 @@
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0176.zip/AD_2023-0176R2_1",
-          "label": "EASA_AD_2023_0176.zip",
-          "kind": "zip"
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0176_R2_superseded.pdf/AD_2023-0176R2_1",
+          "label": "EASA_AD_2023_0176_R2_superseded.pdf",
+          "kind": "pdf"
         },
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0176_R2.pdf/AD_2023-0176R2_2",
-          "label": "EASA_AD_2023_0176_R2.pdf",
-          "kind": "pdf"
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0176.zip/AD_2023-0176R2_2",
+          "label": "EASA_AD_2023_0176.zip",
+          "kind": "zip"
         }
       ]
     },
@@ -1607,29 +1704,6 @@
       ]
     },
     {
-      "number": "26-141",
-      "url": "https://ad.easa.europa.eu/ad/26-141",
-      "issued_by": "EU",
-      "issue_date": "2026-11-18",
-      "effective_date": null,
-      "subject": "Flight Controls – Flight Control and Guidance System – Modification",
-      "class_hint": "PAD",
-      "approval_holders": [
-        "AIRBUS S.A.S."
-      ],
-      "models": [
-        "A350",
-        "A350-941"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_141.pdf/PAD_26-141_1",
-          "label": "EASA_PAD_26_141.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "2026-0139R1",
       "url": "https://ad.easa.europa.eu/ad/2026-0139R1",
       "issued_by": "EU",
@@ -1712,6 +1786,29 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_140.pdf/PAD_26-140_1",
           "label": "EASA_PAD_26_140.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "26-141",
+      "url": "https://ad.easa.europa.eu/ad/26-141",
+      "issued_by": "EU",
+      "issue_date": "2026-11-18",
+      "effective_date": null,
+      "subject": "Flight Controls – Flight Control and Guidance System – Modification",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "AIRBUS S.A.S."
+      ],
+      "models": [
+        "A350",
+        "A350-941"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_141.pdf/PAD_26-141_1",
+          "label": "EASA_PAD_26_141.pdf",
           "kind": "pdf"
         }
       ]
@@ -2176,61 +2273,52 @@
       ]
     },
     {
-      "number": "2026-0216",
-      "url": "https://ad.easa.europa.eu/ad/2026-0216",
-      "issued_by": "EU",
+      "number": "US-2026-21-07",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-21-07",
+      "issued_by": "US",
       "issue_date": "2026-11-11",
-      "effective_date": "2026-11-18",
-      "subject": "Wings – Wing Mid Spars – Inspection",
+      "effective_date": "2026-12-01",
+      "subject": "Wings - Left- and Right-Side Form-in-Place Gasket - Inspection",
       "class_hint": null,
       "approval_holders": [
-        "AIRBUS S.A.S."
+        "BOEING"
       ],
       "models": [
-        "A380",
-        "A380-841",
-        "A380-842",
-        "A380-861"
+        "737",
+        "737-8 (MAX)",
+        "737-8200 (MAX)",
+        "737-9 (MAX)"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0216.pdf/AD_2026-0216_1",
-          "label": "EASA_AD_2026_0216.pdf",
+          "url": "https://ad.easa.europa.eu/blob/2026-21-07.pdf/AD_US-2026-21-07_1",
+          "label": "2026-21-07.pdf",
           "kind": "pdf"
         }
       ]
     },
     {
-      "number": "26-136",
-      "url": "https://ad.easa.europa.eu/ad/26-136",
-      "issued_by": "EU",
+      "number": "US-2026-21-08",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-21-08",
+      "issued_by": "US",
       "issue_date": "2026-11-11",
-      "effective_date": null,
-      "subject": "Time Limits / Maintenance Checks – Time Limits Manual / Maintenance Programme – Amendment",
-      "class_hint": "PAD",
+      "effective_date": "2026-12-01",
+      "subject": "SUPERSEDED BY FAA AD 2026-24-05",
+      "class_hint": null,
       "approval_holders": [
-        "ROLLS-ROYCE DEUTSCHLAND Ltd & Co KG"
+        "BOEING"
       ],
       "models": [
-        "TRENT 1000",
-        "Trent 1000-AE3",
-        "Trent 1000-CE3",
-        "Trent 1000-D3",
-        "Trent 1000-G3",
-        "Trent 1000-H3",
-        "Trent 1000-J3",
-        "Trent 1000-K3",
-        "Trent 1000-L3",
-        "Trent 1000-M3",
-        "Trent 1000-N3",
-        "Trent 1000-P3",
-        "Trent 1000-Q3",
-        "Trent 1000-R3"
+        "737",
+        "737-700",
+        "737-700C",
+        "737-800",
+        "737-900ER"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_136.pdf/PAD_26-136_1",
-          "label": "EASA_PAD_26_136.pdf",
+          "url": "https://ad.easa.europa.eu/blob/2026-21-08_superseded.pdf/AD_US-2026-21-08_1",
+          "label": "2026-21-08_superseded.pdf",
           "kind": "pdf"
         }
       ]
@@ -2384,52 +2472,97 @@
       ]
     },
     {
-      "number": "US-2026-21-07",
-      "url": "https://ad.easa.europa.eu/ad/US-2026-21-07",
-      "issued_by": "US",
+      "number": "2026-0216",
+      "url": "https://ad.easa.europa.eu/ad/2026-0216",
+      "issued_by": "EU",
       "issue_date": "2026-11-11",
-      "effective_date": "2026-12-01",
-      "subject": "Wings - Left- and Right-Side Form-in-Place Gasket - Inspection",
+      "effective_date": "2026-11-18",
+      "subject": "Wings – Wing Mid Spars – Inspection",
       "class_hint": null,
       "approval_holders": [
-        "BOEING"
+        "AIRBUS S.A.S."
       ],
       "models": [
-        "737",
-        "737-8 (MAX)",
-        "737-8200 (MAX)",
-        "737-9 (MAX)"
+        "A380",
+        "A380-841",
+        "A380-842",
+        "A380-861"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/2026-21-07.pdf/AD_US-2026-21-07_1",
-          "label": "2026-21-07.pdf",
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0216.pdf/AD_2026-0216_1",
+          "label": "EASA_AD_2026_0216.pdf",
           "kind": "pdf"
         }
       ]
     },
     {
-      "number": "US-2026-21-08",
-      "url": "https://ad.easa.europa.eu/ad/US-2026-21-08",
-      "issued_by": "US",
+      "number": "26-136",
+      "url": "https://ad.easa.europa.eu/ad/26-136",
+      "issued_by": "EU",
       "issue_date": "2026-11-11",
-      "effective_date": "2026-12-01",
-      "subject": "SUPERSEDED BY FAA AD 2026-24-05",
-      "class_hint": null,
+      "effective_date": null,
+      "subject": "Time Limits / Maintenance Checks – Time Limits Manual / Maintenance Programme – Amendment",
+      "class_hint": "PAD",
       "approval_holders": [
-        "BOEING"
+        "ROLLS-ROYCE DEUTSCHLAND Ltd & Co KG"
       ],
       "models": [
-        "737",
-        "737-700",
-        "737-700C",
-        "737-800",
-        "737-900ER"
+        "TRENT 1000",
+        "Trent 1000-AE3",
+        "Trent 1000-CE3",
+        "Trent 1000-D3",
+        "Trent 1000-G3",
+        "Trent 1000-H3",
+        "Trent 1000-J3",
+        "Trent 1000-K3",
+        "Trent 1000-L3",
+        "Trent 1000-M3",
+        "Trent 1000-N3",
+        "Trent 1000-P3",
+        "Trent 1000-Q3",
+        "Trent 1000-R3"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/2026-21-08_superseded.pdf/AD_US-2026-21-08_1",
-          "label": "2026-21-08_superseded.pdf",
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_136.pdf/PAD_26-136_1",
+          "label": "EASA_PAD_26_136.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "2026-0202R1",
+      "url": "https://ad.easa.europa.eu/ad/2026-0202R1",
+      "issued_by": "EU",
+      "issue_date": "2026-11-06",
+      "effective_date": "2026-11-09",
+      "subject": "Stabilizers – Vertical Fin – Inspection / Modification; Placards and Markings – Interior Placards – Installation; Aircraft Flight Manual / Airspeed Limitations – Amendment",
+      "class_hint": null,
+      "approval_holders": [
+        "AIRBUS HELICOPTERS"
+      ],
+      "models": [
+        "AS 350",
+        "EC 130",
+        "AS 350 B3",
+        "AS 355",
+        "AS 355 E",
+        "AS 355 F",
+        "AS 355 F1",
+        "AS 355 F2",
+        "AS 355 N",
+        "AS 355 NP"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0202.zip/AD_2026-0202R1_1",
+          "label": "EASA_AD_2026_0202.zip",
+          "kind": "zip"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0202R1.pdf/AD_2026-0202R1_2",
+          "label": "EASA_AD_2026_0202R1.pdf",
           "kind": "pdf"
         }
       ]
@@ -2517,42 +2650,6 @@
       ]
     },
     {
-      "number": "2026-0202R1",
-      "url": "https://ad.easa.europa.eu/ad/2026-0202R1",
-      "issued_by": "EU",
-      "issue_date": "2026-11-06",
-      "effective_date": "2026-11-09",
-      "subject": "Stabilizers – Vertical Fin – Inspection / Modification; Placards and Markings – Interior Placards – Installation; Aircraft Flight Manual / Airspeed Limitations – Amendment",
-      "class_hint": null,
-      "approval_holders": [
-        "AIRBUS HELICOPTERS"
-      ],
-      "models": [
-        "AS 350",
-        "EC 130",
-        "AS 350 B3",
-        "AS 355",
-        "AS 355 E",
-        "AS 355 F",
-        "AS 355 F1",
-        "AS 355 F2",
-        "AS 355 N",
-        "AS 355 NP"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0202.zip/AD_2026-0202R1_1",
-          "label": "EASA_AD_2026_0202.zip",
-          "kind": "zip"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0202R1.pdf/AD_2026-0202R1_2",
-          "label": "EASA_AD_2026_0202R1.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "2026-0203",
       "url": "https://ad.easa.europa.eu/ad/2026-0203",
       "issued_by": "EU",
@@ -2593,6 +2690,33 @@
       ]
     },
     {
+      "number": "26-133",
+      "url": "https://ad.easa.europa.eu/ad/26-133",
+      "issued_by": "EU",
+      "issue_date": "2026-11-04",
+      "effective_date": null,
+      "subject": "Doors – Main Deck Cargo Door Actuator Bearing Fittings – Inspection",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "AIRBUS S.A.S."
+      ],
+      "models": [
+        "A310",
+        "A310-203",
+        "A310-203C",
+        "A310-221",
+        "A310-222",
+        "EASA STC 10013960"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_133.pdf/PAD_26-133_1",
+          "label": "EASA_PAD_26_133.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "26-132",
       "url": "https://ad.easa.europa.eu/ad/26-132",
       "issued_by": "EU",
@@ -2622,33 +2746,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_132.pdf/PAD_26-132_1",
           "label": "EASA_PAD_26_132.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "26-133",
-      "url": "https://ad.easa.europa.eu/ad/26-133",
-      "issued_by": "EU",
-      "issue_date": "2026-11-04",
-      "effective_date": null,
-      "subject": "Doors – Main Deck Cargo Door Actuator Bearing Fittings – Inspection",
-      "class_hint": "PAD",
-      "approval_holders": [
-        "AIRBUS S.A.S."
-      ],
-      "models": [
-        "A310",
-        "A310-203",
-        "A310-203C",
-        "A310-221",
-        "A310-222",
-        "EASA STC 10013960"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_133.pdf/PAD_26-133_1",
-          "label": "EASA_PAD_26_133.pdf",
           "kind": "pdf"
         }
       ]
@@ -2735,6 +2832,30 @@
       ]
     },
     {
+      "number": "US-2026-21-12",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-21-12",
+      "issued_by": "US",
+      "issue_date": "2026-11-03",
+      "effective_date": "2026-12-01",
+      "subject": "Equipment/Furnishings - Passenger Service Unit-Mounted Video Monitors - Replacement",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "757",
+        "757-200",
+        "757-300"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-21-12.pdf/AD_US-2026-21-12_1",
+          "label": "2026-21-12.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "CF-2026-56",
       "url": "https://ad.easa.europa.eu/ad/CF-2026-56",
       "issued_by": "CA",
@@ -2757,30 +2878,6 @@
         {
           "url": "https://ad.easa.europa.eu/blob/CF-2026-56-E.pdf/AD_CF-2026-56_2",
           "label": "CF-2026-56-E.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
-      "number": "US-2026-21-12",
-      "url": "https://ad.easa.europa.eu/ad/US-2026-21-12",
-      "issued_by": "US",
-      "issue_date": "2026-11-03",
-      "effective_date": "2026-12-01",
-      "subject": "Equipment/Furnishings - Passenger Service Unit-Mounted Video Monitors - Replacement",
-      "class_hint": null,
-      "approval_holders": [
-        "BOEING"
-      ],
-      "models": [
-        "757",
-        "757-200",
-        "757-300"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/2026-21-12.pdf/AD_US-2026-21-12_1",
-          "label": "2026-21-12.pdf",
           "kind": "pdf"
         }
       ]
@@ -2815,31 +2912,31 @@
       ]
     },
     {
-      "number": "CF-2026-53",
-      "url": "https://ad.easa.europa.eu/ad/CF-2026-53",
-      "issued_by": "CA",
+      "number": "2026-0210",
+      "url": "https://ad.easa.europa.eu/ad/2026-0210",
+      "issued_by": "EU",
       "issue_date": "2026-11-03",
-      "effective_date": "2026-11-04",
-      "subject": "Powerplant – A220 Freezing Fog Limitation - Implementation / Amendment",
+      "effective_date": "2026-11-17",
+      "subject": "Stabilizers – Trimmable Horizontal Stabilizer Centre Joint Pivot Fitting – Inspections",
       "class_hint": null,
       "approval_holders": [
-        "AIRBUS CANADA LP"
+        "AIRBUS S.A.S."
       ],
       "models": [
-        "BD-500 (A220 Series)",
-        "BD-500-1A10 (A220-100)",
-        "BD-500-1A11 (A220-300)"
+        "A350",
+        "A350-1041",
+        "A350-941"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-53-E.pdf/AD_CF-2026-53_1",
-          "label": "CF-2026-53-E.pdf",
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0210.pdf/AD_2026-0210_1",
+          "label": "EASA_AD_2026_0210.pdf",
           "kind": "pdf"
         },
         {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-53-F.pdf/AD_CF-2026-53_2",
-          "label": "CF-2026-53-F.pdf",
-          "kind": "pdf"
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_110.zip/AD_2026-0210_2",
+          "label": "EASA_PAD_26_110.zip",
+          "kind": "zip"
         }
       ]
     },
@@ -2888,52 +2985,58 @@
       ]
     },
     {
-      "number": "2026-0210",
-      "url": "https://ad.easa.europa.eu/ad/2026-0210",
-      "issued_by": "EU",
+      "number": "CF-2026-53",
+      "url": "https://ad.easa.europa.eu/ad/CF-2026-53",
+      "issued_by": "CA",
       "issue_date": "2026-11-03",
-      "effective_date": "2026-11-17",
-      "subject": "Stabilizers – Trimmable Horizontal Stabilizer Centre Joint Pivot Fitting – Inspections",
+      "effective_date": "2026-11-04",
+      "subject": "Powerplant – A220 Freezing Fog Limitation - Implementation / Amendment",
       "class_hint": null,
       "approval_holders": [
-        "AIRBUS S.A.S."
+        "AIRBUS CANADA LP"
       ],
       "models": [
-        "A350",
-        "A350-1041",
-        "A350-941"
+        "BD-500 (A220 Series)",
+        "BD-500-1A10 (A220-100)",
+        "BD-500-1A11 (A220-300)"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0210.pdf/AD_2026-0210_1",
-          "label": "EASA_AD_2026_0210.pdf",
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-53-E.pdf/AD_CF-2026-53_1",
+          "label": "CF-2026-53-E.pdf",
           "kind": "pdf"
         },
         {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_110.zip/AD_2026-0210_2",
-          "label": "EASA_PAD_26_110.zip",
-          "kind": "zip"
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-53-F.pdf/AD_CF-2026-53_2",
+          "label": "CF-2026-53-F.pdf",
+          "kind": "pdf"
         }
       ]
     },
     {
-      "number": "2026-0208",
-      "url": "https://ad.easa.europa.eu/ad/2026-0208",
-      "issued_by": "EU",
+      "number": "CF-2026-55",
+      "url": "https://ad.easa.europa.eu/ad/CF-2026-55",
+      "issued_by": "CA",
       "issue_date": "2026-11-02",
-      "effective_date": null,
-      "subject": "Engine – Low Pressure Turbine Stage 2 Discs – Replacement",
-      "class_hint": "ADR",
+      "effective_date": "2026-11-06",
+      "subject": "Wings – Potential Incorrect Sealant Application on Lower Stabilizer Fitting Bolts - Inspection",
+      "class_hint": null,
       "approval_holders": [
-        "EPI EUROPROP INTERNATIONAL GmbH"
+        "AIRBUS CANADA LP"
       ],
       "models": [
-        "TP400-D6"
+        "BD-500 (A220 Series)",
+        "BD-500-1A11 (A220-300)"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/TP400_Explanatory_Statement.pdf/ADR_2026-0208_1",
-          "label": "TP400_Explanatory_Statement.pdf",
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-55-E.pdf/AD_CF-2026-55_1",
+          "label": "CF-2026-55-E.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-55-F.pdf/AD_CF-2026-55_2",
+          "label": "CF-2026-55-F.pdf",
           "kind": "pdf"
         }
       ]
@@ -2967,29 +3070,23 @@
       ]
     },
     {
-      "number": "CF-2026-55",
-      "url": "https://ad.easa.europa.eu/ad/CF-2026-55",
-      "issued_by": "CA",
+      "number": "2026-0208",
+      "url": "https://ad.easa.europa.eu/ad/2026-0208",
+      "issued_by": "EU",
       "issue_date": "2026-11-02",
-      "effective_date": "2026-11-06",
-      "subject": "Wings – Potential Incorrect Sealant Application on Lower Stabilizer Fitting Bolts - Inspection",
-      "class_hint": null,
+      "effective_date": null,
+      "subject": "Engine – Low Pressure Turbine Stage 2 Discs – Replacement",
+      "class_hint": "ADR",
       "approval_holders": [
-        "AIRBUS CANADA LP"
+        "EPI EUROPROP INTERNATIONAL GmbH"
       ],
       "models": [
-        "BD-500 (A220 Series)",
-        "BD-500-1A11 (A220-300)"
+        "TP400-D6"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-55-E.pdf/AD_CF-2026-55_1",
-          "label": "CF-2026-55-E.pdf",
-          "kind": "pdf"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-55-F.pdf/AD_CF-2026-55_2",
-          "label": "CF-2026-55-F.pdf",
+          "url": "https://ad.easa.europa.eu/blob/TP400_Explanatory_Statement.pdf/ADR_2026-0208_1",
+          "label": "TP400_Explanatory_Statement.pdf",
           "kind": "pdf"
         }
       ]
