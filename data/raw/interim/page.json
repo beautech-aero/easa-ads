@@ -3,7 +3,7 @@
   "last_updated_raw": null,
   "window": {
     "from": "2026-09-18",
-    "to": "2026-12-11"
+    "to": "2026-12-14"
   },
   "biweekly": [
     {
@@ -119,53 +119,105 @@
   ],
   "publications": [
     {
-      "number": "US-2026-24-09",
-      "url": "https://ad.easa.europa.eu/ad/US-2026-24-09",
-      "issued_by": "US",
-      "issue_date": "2026-12-11",
-      "effective_date": "2027-01-08",
-      "subject": "Communications - Corrosion Of Adapter Plate High Gain Antenna - Inspection / Repair / Replacement",
+      "number": "2026-0236",
+      "url": "https://ad.easa.europa.eu/ad/2026-0236",
+      "issued_by": "EU",
+      "issue_date": "2026-12-14",
+      "effective_date": "2026-12-28",
+      "subject": "Rotors Flight Control – Tail Rotor Actuator – Inspection",
       "class_hint": null,
       "approval_holders": [
-        "BOEING"
+        "AIRBUS HELICOPTERS DEUTSCHLAND"
       ],
       "models": [
-        "777",
-        "777-200",
-        "777-200LR",
-        "777-300",
-        "777-300ER"
+        "MBB-BK 117",
+        "MBB-BK 117 C-2"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/2026-24-09.pdf/AD_US-2026-24-09_1",
-          "label": "2026-24-09.pdf",
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0236.pdf/AD_2026-0236_1",
+          "label": "EASA_AD_2026_0236.pdf",
           "kind": "pdf"
         }
       ]
     },
     {
-      "number": "US-2026-25-02",
-      "url": "https://ad.easa.europa.eu/ad/US-2026-25-02",
-      "issued_by": "US",
-      "issue_date": "2026-12-11",
-      "effective_date": "2027-01-14",
-      "subject": "Fuselage - Lap Splices Widespread Fatigue Damage - Inspection/ Repair",
+      "number": "CF-2026-63",
+      "url": "https://ad.easa.europa.eu/ad/CF-2026-63",
+      "issued_by": "CA",
+      "issue_date": "2026-12-14",
+      "effective_date": "2026-12-25",
+      "subject": "Equipment/Furnishings – Flight Crew Seat Vertical Position Lock Inoperative - Inspection/ Replacement",
       "class_hint": null,
       "approval_holders": [
-        "AVIATION PARTNERS BOEING",
-        "BOEING"
+        "AIRBUS CANADA LP"
       ],
       "models": [
-        "FAA STC ST01518SE",
-        "757",
-        "757-200",
-        "757-200CB"
+        "BD-500 (A220 Series)",
+        "BD-500-1A10 (A220-100)",
+        "BD-500-1A11 (A220-300)"
       ],
       "documents": [
         {
-          "url": "https://ad.easa.europa.eu/blob/2026-25-02.pdf/AD_US-2026-25-02_1",
-          "label": "2026-25-02.pdf",
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-63-E.pdf/AD_CF-2026-63_1",
+          "label": "CF-2026-63-E.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-63-F.pdf/AD_CF-2026-63_2",
+          "label": "CF-2026-63-F.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "2026-11",
+      "url": "https://ad.easa.europa.eu/ad/2026-11",
+      "issued_by": "EU",
+      "issue_date": "2026-12-14",
+      "effective_date": null,
+      "subject": "Effect of certain wing coatings on anti-icing fluids performance",
+      "class_hint": "SIB",
+      "approval_holders": [
+        "Safety Information Bulletin"
+      ],
+      "models": [
+        "Airworthiness",
+        "Operations"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_SIB_2026_11.pdf/SIB_2026-11_1",
+          "label": "EASA_SIB_2026_11.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "CF-2026-62",
+      "url": "https://ad.easa.europa.eu/ad/CF-2026-62",
+      "issued_by": "CA",
+      "issue_date": "2026-12-14",
+      "effective_date": "2026-12-22",
+      "subject": "Fuselage – Skin Assembly – Discrepant Fasteners at Air Data System Probe Doubler - Replacement",
+      "class_hint": null,
+      "approval_holders": [
+        "AIRBUS CANADA LP"
+      ],
+      "models": [
+        "BD-500 (A220 Series)",
+        "BD-500-1A10 (A220-100)",
+        "BD-500-1A11 (A220-300)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-62-E.pdf/AD_CF-2026-62_1",
+          "label": "CF-2026-62-E.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-62-F.pdf/AD_CF-2026-62_2",
+          "label": "CF-2026-62-F.pdf",
           "kind": "pdf"
         }
       ]
@@ -302,6 +354,58 @@
       ]
     },
     {
+      "number": "US-2026-24-09",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-24-09",
+      "issued_by": "US",
+      "issue_date": "2026-12-11",
+      "effective_date": "2027-01-08",
+      "subject": "Communications - Corrosion Of Adapter Plate High Gain Antenna - Inspection / Repair / Replacement",
+      "class_hint": null,
+      "approval_holders": [
+        "BOEING"
+      ],
+      "models": [
+        "777",
+        "777-200",
+        "777-200LR",
+        "777-300",
+        "777-300ER"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-24-09.pdf/AD_US-2026-24-09_1",
+          "label": "2026-24-09.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "US-2026-25-02",
+      "url": "https://ad.easa.europa.eu/ad/US-2026-25-02",
+      "issued_by": "US",
+      "issue_date": "2026-12-11",
+      "effective_date": "2027-01-14",
+      "subject": "Fuselage - Lap Splices Widespread Fatigue Damage - Inspection/ Repair",
+      "class_hint": null,
+      "approval_holders": [
+        "AVIATION PARTNERS BOEING",
+        "BOEING"
+      ],
+      "models": [
+        "FAA STC ST01518SE",
+        "757",
+        "757-200",
+        "757-200CB"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/2026-25-02.pdf/AD_US-2026-25-02_1",
+          "label": "2026-25-02.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "2026-0191R1",
       "url": "https://ad.easa.europa.eu/ad/2026-0191R1",
       "issued_by": "EU",
@@ -377,6 +481,30 @@
       ]
     },
     {
+      "number": "26-152",
+      "url": "https://ad.easa.europa.eu/ad/26-152",
+      "issued_by": "EU",
+      "issue_date": "2026-12-10",
+      "effective_date": null,
+      "subject": "Time Limits / Maintenance Checks – Airworthiness Limitations Section Part 5, Fuel Airworthiness Limitations – Amendment",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "AIRBUS S.A.S."
+      ],
+      "models": [
+        "A350",
+        "A350-1041",
+        "A350-941"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_152.pdf/PAD_26-152_1",
+          "label": "EASA_PAD_26_152.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
       "number": "US-2026-24-10",
       "url": "https://ad.easa.europa.eu/ad/US-2026-24-10",
       "issued_by": "US",
@@ -402,30 +530,6 @@
       ]
     },
     {
-      "number": "26-152",
-      "url": "https://ad.easa.europa.eu/ad/26-152",
-      "issued_by": "EU",
-      "issue_date": "2026-12-10",
-      "effective_date": null,
-      "subject": "Time Limits / Maintenance Checks – Airworthiness Limitations Section Part 5, Fuel Airworthiness Limitations – Amendment",
-      "class_hint": "PAD",
-      "approval_holders": [
-        "AIRBUS S.A.S."
-      ],
-      "models": [
-        "A350",
-        "A350-1041",
-        "A350-941"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_152.pdf/PAD_26-152_1",
-          "label": "EASA_PAD_26_152.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "26-151",
       "url": "https://ad.easa.europa.eu/ad/26-151",
       "issued_by": "EU",
@@ -443,6 +547,30 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_151.pdf/PAD_26-151_1",
           "label": "EASA_PAD_26_151.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "26-150",
+      "url": "https://ad.easa.europa.eu/ad/26-150",
+      "issued_by": "EU",
+      "issue_date": "2026-12-09",
+      "effective_date": null,
+      "subject": "Time Limits / Maintenance Checks – Time Limits Manual / Maintenance Programme – Amendment",
+      "class_hint": "PAD",
+      "approval_holders": [
+        "ROLLS-ROYCE DEUTSCHLAND Ltd & Co KG"
+      ],
+      "models": [
+        "TRENT 7000",
+        "Trent7000-72",
+        "Trent7000-72C"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_150.pdf/PAD_26-150_1",
+          "label": "EASA_PAD_26_150.pdf",
           "kind": "pdf"
         }
       ]
@@ -477,30 +605,6 @@
       ]
     },
     {
-      "number": "26-150",
-      "url": "https://ad.easa.europa.eu/ad/26-150",
-      "issued_by": "EU",
-      "issue_date": "2026-12-09",
-      "effective_date": null,
-      "subject": "Time Limits / Maintenance Checks – Time Limits Manual / Maintenance Programme – Amendment",
-      "class_hint": "PAD",
-      "approval_holders": [
-        "ROLLS-ROYCE DEUTSCHLAND Ltd & Co KG"
-      ],
-      "models": [
-        "TRENT 7000",
-        "Trent7000-72",
-        "Trent7000-72C"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_150.pdf/PAD_26-150_1",
-          "label": "EASA_PAD_26_150.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "2021-0039R3",
       "url": "https://ad.easa.europa.eu/ad/2021-0039R3",
       "issued_by": "EU",
@@ -526,35 +630,6 @@
           "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021-0039R3.zip/AD_2021-0039R3_2",
           "label": "EASA_AD_2021-0039R3.zip",
           "kind": "zip"
-        }
-      ]
-    },
-    {
-      "number": "2026-0231",
-      "url": "https://ad.easa.europa.eu/ad/2026-0231",
-      "issued_by": "EU",
-      "issue_date": "2026-12-08",
-      "effective_date": "2026-12-22",
-      "subject": "Flight Controls – Aileron and Tab / Crank Arm Rivets for the Aileron Potentiometer – Inspection",
-      "class_hint": null,
-      "approval_holders": [
-        "SAAB AB"
-      ],
-      "models": [
-        "340",
-        "340B",
-        "SF340A"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_131.zip/AD_2026-0231_1",
-          "label": "EASA_PAD_26_131.zip",
-          "kind": "zip"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0231.pdf/AD_2026-0231_2",
-          "label": "EASA_AD_2026_0231.pdf",
-          "kind": "pdf"
         }
       ]
     },
@@ -686,6 +761,35 @@
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_113.zip/AD_2026-0233_2",
           "label": "EASA_PAD_26_113.zip",
           "kind": "zip"
+        }
+      ]
+    },
+    {
+      "number": "2026-0231",
+      "url": "https://ad.easa.europa.eu/ad/2026-0231",
+      "issued_by": "EU",
+      "issue_date": "2026-12-08",
+      "effective_date": "2026-12-22",
+      "subject": "Flight Controls – Aileron and Tab / Crank Arm Rivets for the Aileron Potentiometer – Inspection",
+      "class_hint": null,
+      "approval_holders": [
+        "SAAB AB"
+      ],
+      "models": [
+        "340",
+        "340B",
+        "SF340A"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_131.zip/AD_2026-0231_1",
+          "label": "EASA_PAD_26_131.zip",
+          "kind": "zip"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0231.pdf/AD_2026-0231_2",
+          "label": "EASA_AD_2026_0231.pdf",
+          "kind": "pdf"
         }
       ]
     },
@@ -1031,35 +1135,6 @@
       ]
     },
     {
-      "number": "CF-2026-61",
-      "url": "https://ad.easa.europa.eu/ad/CF-2026-61",
-      "issued_by": "CA",
-      "issue_date": "2026-12-01",
-      "effective_date": "2026-12-07",
-      "subject": "Electrical System Installation – Ram Air Turbine Harness Low Clearance in Middle Fuselage - Inspection",
-      "class_hint": null,
-      "approval_holders": [
-        "AIRBUS CANADA LP"
-      ],
-      "models": [
-        "BD-500 (A220 Series)",
-        "BD-500-1A10 (A220-100)",
-        "BD-500-1A11 (A220-300)"
-      ],
-      "documents": [
-        {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-E.pdf/AD_CF-2026-61_1",
-          "label": "CF-2026-61-E.pdf",
-          "kind": "pdf"
-        },
-        {
-          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-F.pdf/AD_CF-2026-61_2",
-          "label": "CF-2026-61-F.pdf",
-          "kind": "pdf"
-        }
-      ]
-    },
-    {
       "number": "26-145",
       "url": "https://ad.easa.europa.eu/ad/26-145",
       "issued_by": "EU",
@@ -1128,6 +1203,35 @@
         {
           "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_145.pdf/PAD_26-145_1",
           "label": "EASA_PAD_26_145.pdf",
+          "kind": "pdf"
+        }
+      ]
+    },
+    {
+      "number": "CF-2026-61",
+      "url": "https://ad.easa.europa.eu/ad/CF-2026-61",
+      "issued_by": "CA",
+      "issue_date": "2026-12-01",
+      "effective_date": "2026-12-07",
+      "subject": "Electrical System Installation – Ram Air Turbine Harness Low Clearance in Middle Fuselage - Inspection",
+      "class_hint": null,
+      "approval_holders": [
+        "AIRBUS CANADA LP"
+      ],
+      "models": [
+        "BD-500 (A220 Series)",
+        "BD-500-1A10 (A220-100)",
+        "BD-500-1A11 (A220-300)"
+      ],
+      "documents": [
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-E.pdf/AD_CF-2026-61_1",
+          "label": "CF-2026-61-E.pdf",
+          "kind": "pdf"
+        },
+        {
+          "url": "https://ad.easa.europa.eu/blob/CF-2026-61-F.pdf/AD_CF-2026-61_2",
+          "label": "CF-2026-61-F.pdf",
           "kind": "pdf"
         }
       ]
